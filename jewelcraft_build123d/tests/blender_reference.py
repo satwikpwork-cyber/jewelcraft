@@ -14,6 +14,7 @@ from types import ModuleType, SimpleNamespace
 
 import bpy  # noqa: F401  (has to come first: it provides bmesh and mathutils)
 
+
 # isort: split
 import bmesh
 from mathutils import Vector
